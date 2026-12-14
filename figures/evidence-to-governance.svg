@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="346" viewBox="0 0 840 346" role="img" aria-labelledby="title description">
+<title id="title">From public evidence to practical governance</title>
+<desc id="description">Three stages of the external documentary assessment: review public policies, identify questions not answered by the reviewed documents, propose five controls. Missing documentation is not proof of missing controls.</desc>
+<rect width="840" height="346" rx="14" fill="#f6f5f0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="30" fill="#547268" font-size="11" font-weight="700" letter-spacing="1.8">EXTERNAL DOCUMENTARY REVIEW / 2026</text>
+<text x="26" y="60" fill="#193e34" font-size="23" font-weight="700">From evidence to accountability</text>
+<g fill="none" stroke="#799589" stroke-width="1.8"><path d="M266 177 H287"/><path d="M553 177 H574"/></g>
+<g fill="#799589"><path d="M282 172 L290 177 282 182Z"/><path d="M569 172 L577 177 569 182Z"/></g>
+<rect x="26" y="83" width="240" height="192" rx="9" fill="#fff" stroke="#b8c9bf"/>
+<text x="43" y="107" fill="#547268" font-size="11" font-weight="700" letter-spacing="1.3">01 / PUBLIC EVIDENCE</text>
+<text x="43" y="137" fill="#193e34" font-size="18" font-weight="700">What can we see?</text>
+<path d="M43 151 H249" stroke="#d3ddd6"/>
+<g font-size="14" fill="#193e34">
+<text x="43" y="176">Privacy policy</text>
+<text x="43" y="201">Data licence agreement</text>
+<text x="43" y="226">Individual rights portal</text>
+</g>
+<text x="43" y="255" fill="#547268" font-size="12">Documents reviewed</text>
+<rect x="291" y="83" width="262" height="192" rx="9" fill="#174a3e"/>
+<text x="308" y="107" fill="#bdd8cb" font-size="11" font-weight="700" letter-spacing="1.3">02 / EVIDENCE GAPS</text>
+<text x="308" y="137" fill="#fff" font-size="18" font-weight="700">What can we verify?</text>
+<path d="M308 151 H536" stroke="#518071"/>
+<g fill="#e1eee7" font-size="14">
+<text x="308" y="176">Source-level lawful basis?</text>
+<text x="308" y="201">How are profiles derived?</text>
+<text x="308" y="226">How is fairness assessed?</text>
+</g>
+<text x="308" y="255" fill="#bdd8cb" font-size="12">Questions for further review</text>
+<rect x="578" y="83" width="236" height="192" rx="9" fill="#efe4d9" stroke="#c7ab96"/>
+<text x="595" y="107" fill="#795335" font-size="11" font-weight="700" letter-spacing="1.3">03 / PROPOSED CONTROLS</text>
+<text x="595" y="137" fill="#795335" font-size="18" font-weight="700">What could improve?</text>
+<path d="M595 151 H797" stroke="#cfb49f"/>
+<g fill="#795335" font-size="13">
+<text x="595" y="174">Provenance register</text>
+<text x="595" y="192">Recorded vs inferred data</text>
+<text x="595" y="210">Segment drift monitoring</text>
+<text x="595" y="228">Data Impact Summary</text>
+<text x="595" y="246">Rights propagation</text>
+</g>
+<path d="M26 294 H814" stroke="#c9d3ca"/>
+<text x="26" y="316" font-size="13" font-weight="700" fill="#193e34">The evidence boundary</text>
+<text x="26" y="333" font-size="12" fill="#547268">Limited public disclosure does not demonstrate that a control is absent or that a law has been breached.</text>
+</g></svg>
