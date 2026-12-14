@@ -1,6 +1,6 @@
 # What Happens After the Cookie Banner?
 
-**A human-centred analysis of consumer profiling and data brokerage**
+**A human-centered analysis of consumer profiling and data brokerage**
 
 Joan Lillo Aguirre · AI governance research · 2026
 
@@ -24,7 +24,7 @@ Originally developed during postgraduate studies in Human-Centered AI Technologi
 
 *Figure 1. The analytical boundary between publicly documented practices and governance questions requiring further evidence.*
 
-The review examines a data products licence agreement, UK/EU privacy documentation and an individual rights portal. It compares their disclosures with regulatory and human-centred governance principles. The diagram and findings table summarise sections 2–4 of the original report; they are not additional empirical findings. The study does not inspect internal systems, measure actual bias, trace a specific cookie or test the effectiveness of Acxiom's controls.
+The review examines a data products licence agreement, UK/EU privacy documentation and an individual rights portal. It compares their disclosures with regulatory and human-centered governance principles. The diagram and findings table summarise sections 2–4 of the original report; they are not additional empirical findings. The study does not inspect internal systems, measure actual bias, trace a specific cookie or test the effectiveness of Acxiom's controls.
 
 ## What the documents establish
 
@@ -63,7 +63,7 @@ These are the author's original recommendations, not descriptions of implemented
 
 The objective is to make governance visible through usable evidence, rather than relying solely on broad commitments. Any implementation would require appropriate safeguards for privacy, confidentiality and legitimate commercial interests.
 
-## Human-centred implications
+## Human-centered implications
 
 Data brokerage creates an information asymmetry: individuals may have limited insight into how their data is combined or how probabilistic inferences affect their representation. The review considers possible implications at three levels: individual agency and contestability, organisational accountability and vendor risk, and societal fairness and trust.
 
@@ -71,14 +71,24 @@ The 2018 Privacy International complaint cited in the report is a civil-society 
 
 ## Research materials
 
+### Full research paper
+
+**[Read the full research paper (PDF)](paper/What_Happens_After_the_Cookie_Banner.pdf)**
+
+Portfolio edition of the original academic report.
+
+### Supporting documentation
+
 - [Complete bibliography — 14 original references](docs/references.md)
 - [Research framework illustration](figures/evidence-to-governance.svg)
 - [Publication and interpretation notes](docs/publication-notes.md)
 - [Copyright and rights notice](COPYRIGHT.md)
 - [Citation metadata](CITATION.cff)
 
-**[Read the complete research paper (PDF)](paper/What_Happens_After_the_Cookie_Banner.pdf)** [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
+## Contact
+
+For research enquiries, [connect with me on LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/).
 
 ---
 
-© 2026 Joan Lillo Aguirre · [LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/)
+© 2026 Joan Lillo Aguirre.
