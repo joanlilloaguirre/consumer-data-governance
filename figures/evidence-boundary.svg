@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="448" viewBox="0 0 840 448" role="img" aria-labelledby="t d">
+<title id="t">What the documents tell us, and what they cannot establish</title><desc id="d">Public documents describe data categories, uses, contractual terms and rights mechanisms. They do not establish the operation of internal governance controls. Five proposed controls make governance more demonstrable.</desc>
+<rect width="840" height="448" rx="14" fill="#f6f5f0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="32" fill="#547268" font-weight="700" font-size="12" letter-spacing="2">DOCUMENTARY REVIEW / 2026</text>
+<text x="30" y="66" fill="#193e34" font-weight="700" font-size="23">What can an external reviewer establish?</text>
+<rect x="30" y="88" width="376" height="202" rx="10" fill="#fff" stroke="#b8c9bf"/>
+<rect x="434" y="88" width="376" height="202" rx="10" fill="#fff" stroke="#d7c6b6"/>
+<rect x="30" y="88" width="376" height="43" rx="10" fill="#174a3e"/>
+<rect x="434" y="88" width="376" height="43" rx="10" fill="#806349"/>
+<text x="50" y="115" fill="#fff" font-weight="700" font-size="17">Documented in sources reviewed</text>
+<text x="454" y="115" fill="#fff" font-weight="700" font-size="17">Requires further evidence</text>
+<g fill="#193e34" font-size="15">
+<circle cx="53" cy="155" r="3" fill="#548270"/><text x="66" y="160">Data categories and stated purposes</text>
+<circle cx="53" cy="191" r="3" fill="#548270"/><text x="66" y="196">Contractual usage restrictions</text>
+<circle cx="53" cy="227" r="3" fill="#548270"/><text x="66" y="232">Access, objection and deletion routes</text>
+<circle cx="53" cy="263" r="3" fill="#548270"/><text x="66" y="268">Broad sources of product data</text>
+</g>
+<g fill="#594b3b" font-size="15">
+<circle cx="457" cy="155" r="3" fill="#ac8462"/><text x="470" y="160">Source-level lawful-basis evidence</text>
+<circle cx="457" cy="191" r="3" fill="#ac8462"/><text x="470" y="196">How inferred attributes are produced</text>
+<circle cx="457" cy="227" r="3" fill="#ac8462"/><text x="470" y="232">Fairness and bias validation</text>
+<circle cx="457" cy="263" r="3" fill="#ac8462"/><text x="470" y="268">Rights propagation across partners</text>
+</g>
+<path d="M218 290 V305 H622 V290 M420 305 V325" fill="none" stroke="#799589" stroke-width="1.7"/>
+<path d="M415 319 L420 328 425 319Z" fill="#799589"/>
+<rect x="30" y="328" width="780" height="72" rx="9" fill="#e1ebe4"/>
+<text x="420" y="353" text-anchor="middle" fill="#174a3e" font-size="16" font-weight="700">Five proposed ways to make governance more demonstrable</text>
+<text x="420" y="378" text-anchor="middle" fill="#345e50" font-size="13">Provenance · recorded vs inferred data · drift · impact reporting · rights propagation</text>
+<text x="420" y="427" text-anchor="middle" fill="#547268" font-size="12">An evidence gap is not a finding of non-compliance.</text>
+</g></svg>
