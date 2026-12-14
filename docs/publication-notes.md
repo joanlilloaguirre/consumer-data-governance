@@ -1,29 +1,21 @@
-# Publication and interpretation notes
+# Research scope and publication notes
 
-## Where the assessment comes from
-
-The public README and its research framework illustration are a portfolio synthesis of the original 2026 academic report, not a separate empirical study.
+The README and research illustration summarise the original academic report. They explain what can be learned from the public documents reviewed, what requires further evidence, and which governance improvements the author proposes.
 
 | Portfolio section | Original report |
 | --- | --- |
-| Public evidence | Section 2.1, p. 4: licence agreement, privacy policy and rights portal |
-| What the documents establish | Sections 2.2–2.3, pp. 5–6: data protection, transparency, fairness, bias and stakeholder impacts |
+| Public evidence | Section 2.1, p. 4 |
+| Findings and evidence gaps | Sections 2.2–2.3, pp. 5–6 |
 | Regulatory and ethical lenses | Sections 2.3 and 3.1, pp. 5–7 |
 | Five proposed controls | Section 4, pp. 8–9 |
 | Human-centred implications | Sections 3.2 and 5, pp. 7–10 |
 
-The phrase “What can an external reviewer establish?” describes the scope of the portfolio synthesis. It is not a quotation or a section title in the original paper.
+The study concerns selected public documents reviewed in March 2026. It is not an internal compliance audit. The absence of publicly available detail does not establish that a control is absent or that a law has been breached.
 
-## Evidence boundary
+## Portfolio edition
 
-The research examines selected public documents, not internal systems or actual control effectiveness. Limited public disclosure is not evidence that a control is absent. The cited 2018 complaint is not a determination of infringement. Industry-wide investigations are context, not findings against Acxiom.
+[Read the full paper (PDF)](../paper/What_Happens_After_the_Cookie_Banner.pdf). The original body text and bibliography are unchanged. The cover has been redesigned, the university logo and private academic identifiers have been removed, and an author copyright notice has been added.
 
-The GDPR and EU AI Act apply according to the particular processing operation, system, intended purpose and organisational role. NIST AI RMF, Value Sensitive Design and Trustworthy AI principles are complementary governance lenses.
+One wording clarification is included on the cover: on p. 7, insufficient upstream data documentation makes downstream assurance harder, not easier. The original wording remains in the body of the paper. The references reproduce the academic bibliography; live links may change.
 
-The five governance recommendations are proposals, not verified implementations.
-
-## Original report
-
-The academic report is a dated documentary review. In section 3.1, p. 7, “makes it easier” appears to reverse the intended relationship between insufficient upstream documentation and downstream assurance. Broad statements concerning sanctions, public governance documents and non-compliance should be read within the study's evidence boundary, not as independently verified current facts. Reference 13's publication date and link require verification.
-
-This personal research portfolio does not claim university endorsement, formal IP clearance, legal certification or peer review.
+© 2026 Joan Lillo Aguirre.

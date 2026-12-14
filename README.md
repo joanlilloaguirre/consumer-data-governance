@@ -24,7 +24,7 @@ Originally developed during postgraduate studies in Human-Centered AI Technologi
 
 *Figure 1. The analytical boundary between publicly documented practices and governance questions requiring further evidence.*
 
-The review examines a data products licence agreement, UK/EU privacy documentation and an individual rights portal. It compares their disclosures with regulatory and human-centred governance principles. It does not inspect internal systems, measure actual bias, trace a specific cookie or test the effectiveness of Acxiom's controls.
+The review examines a data products licence agreement, UK/EU privacy documentation and an individual rights portal. It compares their disclosures with regulatory and human-centred governance principles. The diagram and findings table summarise sections 2–4 of the original report; they are not additional empirical findings. The study does not inspect internal systems, measure actual bias, trace a specific cookie or test the effectiveness of Acxiom's controls.
 
 ## What the documents establish
 
@@ -77,7 +77,7 @@ The 2018 Privacy International complaint cited in the report is a civil-society 
 - [Copyright and rights notice](COPYRIGHT.md)
 - [Citation metadata](CITATION.cff)
 
-The full academic report is retained separately pending preparation of a privacy-reviewed portfolio edition and review of dated or potentially ambiguous statements. [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
+**[Read the complete research paper (PDF)](paper/What_Happens_After_the_Cookie_Banner.pdf).** This portfolio edition retains the original research text and references, with a redesigned cover, personal academic identifiers removed and an author copyright notice. [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
 
 ---
 
