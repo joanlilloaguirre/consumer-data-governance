@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the original academic research when referring to this overview."
+title: "What Happens After the Cookie Banner? — Research overview"
+authors:
+  - family-names: "Lillo Aguirre"
+    given-names: "Joan"
+repository-code: "https://github.com/joanlilloaguirre/consumer-data-governance"
+preferred-citation:
+  type: report
+  title: "What Happens After the Cookie Banner? A Human-Centered Analysis of Acxiom’s Profiling and Data Brokerage System"
+  authors:
+    - family-names: "Lillo Aguirre"
+      given-names: "Joan"
+  year: 2026
+  notes: "Academic documentary review; not peer reviewed."
+  url: "https://github.com/joanlilloaguirre/consumer-data-governance"
