@@ -77,7 +77,7 @@ The 2018 Privacy International complaint cited in the report is a civil-society 
 - [Copyright and rights notice](COPYRIGHT.md)
 - [Citation metadata](CITATION.cff)
 
-**[Read the complete research paper (PDF)](paper/What_Happens_After_the_Cookie_Banner.pdf).** This portfolio edition retains the original research text and references, with a redesigned cover, personal academic identifiers removed and an author copyright notice. [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
+**[Read the complete research paper (PDF)](paper/What_Happens_After_the_Cookie_Banner.pdf)** [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
 
 ---
 
